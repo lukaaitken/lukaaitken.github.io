@@ -19,7 +19,7 @@ export const profile = {
   email: 'lukaaitken21@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf
   bio: [
-    "Hi, I'm Luka. I'm a developer who enjoys turning ideas into polished, working products.",
+    "Software Engineering graduate (B.Eng.), Engineer-in-Training (E.I.T.) and Senior Systems Analyst at Northern Health",
     'Outside of coding I like to keep learning, tinker with side projects, and share what I build.', 
   ],
 };
@@ -47,10 +47,13 @@ const projectsData: ProjectType[] = [
 
 const education: ExperienceType[] = [
   { year: 'SEPT 2020 – JUNE 2025', title: 'Bachelor of Engineering in Software Engineering', institute: 'Thompson Rivers University', desc: '{TO DO}' },
+    { year: 'SEPT 2015 – JUNE 2020', title: 'High School Diploma', institute: 'Duchess Park Secondary School', desc: '{TO DO}' },
 ];
 
 const experience: ExperienceType[] = [
   { year: 'JAN 2026 – Present', title: 'Senior Systems Analyst', institute: 'Northern Health', desc: "Develop and maintain SQL data marts, complex queries, and ETL processes supporting Northern Health's enterprise reporting environment. Contribute to the CeDaR platform, integrating patient and client records across clinical systems using FHIR standards. Build enterprise reports, dashboards, and scorecards using Tableau and SSRS to support data-driven decision-making across Northern Health." },
+  { year: 'SEPT 2024 – JUNE 2025', title: 'Application Technical Analyst - Casual', institute: 'Northern Health', desc: "Working as a casual during my last year of school"},
+  { year: 'AUG 2023 – AUG 2024', title: 'Application Technical Analyst - Co-op', institute: 'Northern Health', desc: ""},
 ];
 
 const tools: ToolsType[] = [
