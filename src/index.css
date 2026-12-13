@@ -119,6 +119,13 @@
 
   html {
     @apply scroll-smooth;
+    font-size: 100%;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      font-size: 150%;
+    }
   }
 
   body {
