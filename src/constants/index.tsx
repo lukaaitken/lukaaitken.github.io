@@ -14,7 +14,7 @@ import { Briefcase, FileText, Github, Home, Linkedin, Mail, User } from 'lucide-
 export const profile = {
   name: 'Luka Aitken, EIT',
   role: 'Senior Systems Analyst',
-  tagline: '{TO DO}',
+  tagline: 'Engineer-in-Training (EIT) | Senior Systems Analyst | BEng Software Engineering Graduate',
   avatar: '/Luka_Profile.jpg',
   email: 'lukaaitken21@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf
