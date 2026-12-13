@@ -1,73 +1,77 @@
-# React + TypeScript + Vite
+# Luka Aitken: Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, with projects, an about page, my resume, and a contact form.
 
-Currently, two official plugins are available:
+**Live site:** https://lukaaitken.github.io/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Home:** a short introduction with quick links
+- **Projects:** a card grid with tags and links
+- **About:** a short bio and the tools I use
+- **Resume:** experience and education timelines, plus a PDF download
+- **Contact:** a validated form that opens your email app with the message filled in (no backend needed)
+- Dark theme, responsive layout, and a mobile slide-out menu with a floating nav on desktop
+- Automatic deployment to GitHub Pages on every push to `main`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vite.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [shadcn/ui](https://ui.shadcn.com/) components
+- [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/) for form validation
+- [Lucide](https://lucide.dev/) icons
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+You'll need [Node.js](https://nodejs.org/) 20.19+ or 22.12+.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+```bash
+# Clone the repo
+git clone https://github.com/lukaaitken/lukaaitken.github.io.git
+cd lukaaitken.github.io
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Install dependencies
+npm install
+
+# Start the dev server (usually http://localhost:5173)
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Other scripts
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Command           | What it does                               |
+| ----------------- | ------------------------------------------ |
+| `npm run dev`     | Start the local dev server                 |
+| `npm run build`   | Type-check and build for production (`dist/`) |
+| `npm run preview` | Preview the production build locally       |
+| `npm run lint`    | Run ESLint                                 |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Customizing the Content
+
+Almost everything on the site is driven by one file: **`src/constants/index.tsx`**.
+
+- `profile`: name, role, tagline, bio, email, and resume link
+- `projectsData`: the project cards
+- `experience` and `education`: the resume timelines
+- `tools`: the tools shown on the About section
+- `navLinks` and `socialLinks`: navigation and social links
+
+## Project Structure
+
 ```
+├── .github/workflows/deploy.yml   # Build and deploy to GitHub Pages
+├── public/                        # Static assets (avatar, images, resume PDF)
+└── src/
+    ├── components/                # Page sections, menus, and shadcn/ui components
+    ├── constants/index.tsx        # Site content (edit this!)
+    ├── types/                     # TypeScript types
+    ├── App.tsx                    # Page layout
+    ├── main.tsx                   # App entry point
+    └── index.css                  # Tailwind setup and theme
+```
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).

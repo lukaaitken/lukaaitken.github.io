@@ -12,15 +12,15 @@ import type {
 import { Briefcase, FileText, Github, Home, Linkedin, Mail, User } from 'lucide-react';
 
 export const profile = {
-  name: 'Luka Aitken',
-  role: 'Web Developer', // TODO: your title
-  tagline: 'I build clean, fast, and accessible websites.', // TODO
+  name: 'Luka Aitken, EIT',
+  role: 'Senior Systems Analyst',
+  tagline: '{TO DO}',
   avatar: '/Luka_Profile.jpg',
-  email: 'you@example.com', // TODO: your email
+  email: 'lukaaitken21@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf
   bio: [
-    "Hi, I'm Luka. I'm a developer who enjoys turning ideas into polished, working products.", // TODO
-    'Outside of coding I like to keep learning, tinker with side projects, and share what I build.', // TODO
+    "Hi, I'm Luka. I'm a developer who enjoys turning ideas into polished, working products.",
+    'Outside of coding I like to keep learning, tinker with side projects, and share what I build.', 
   ],
 };
 
@@ -34,7 +34,7 @@ const navLinks: LinksType[] = [
 
 const socialLinks: LinksType[] = [
   { icon: Github, label: 'GitHub', link: 'https://github.com/lukaaitken' },
-  { icon: Linkedin, label: 'LinkedIn', link: '#' }, // TODO
+  { icon: Linkedin, label: 'LinkedIn', link: 'https://www.linkedin.com/in/lukaaitken/' },
   { icon: Mail, label: 'Email', link: `mailto:${profile.email}` },
 ];
 
@@ -43,15 +43,15 @@ const projectsData: ProjectType[] = [
   { imgSrc: '/images/project-ph-2.jpeg', title: 'Project Two', tags: ['Node.js', 'API'], projectLink: '#' },
   { imgSrc: '/images/project-ph-3.jpeg', title: 'Project Three', tags: ['Tailwind', 'Design'], projectLink: '#' },
   { imgSrc: '/images/project-ph-4.jpeg', title: 'Project Four', tags: ['Full stack'], projectLink: '#' },
-]; // TODO: replace with your real projects
+]; 
 
 const education: ExperienceType[] = [
-  { year: '20XX – 20XX', title: 'Your Degree or Program', institute: 'Your School', desc: 'A line about what you studied or focused on.' },
-]; // TODO
+  { year: 'SEPT 2020 – JUNE 2025', title: 'Bachelor of Engineering in Software Engineering', institute: 'Thompson Rivers University', desc: '{TO DO}' },
+];
 
 const experience: ExperienceType[] = [
-  { year: '20XX – Present', title: 'Your Role', institute: 'Company or Freelance', desc: 'A line or two about what you built and the impact it had.' },
-]; // TODO
+  { year: 'JAN 2026 – Present', title: 'Senior Systems Analyst', institute: 'Northern Health', desc: "Develop and maintain SQL data marts, complex queries, and ETL processes supporting Northern Health's enterprise reporting environment. Contribute to the CeDaR platform, integrating patient and client records across clinical systems using FHIR standards. Build enterprise reports, dashboards, and scorecards using Tableau and SSRS to support data-driven decision-making across Northern Health." },
+];
 
 const tools: ToolsType[] = [
   { label: 'Figma', imgSrc: '/images/tools/figma.svg' },
