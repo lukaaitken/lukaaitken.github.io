@@ -1,7 +1,5 @@
-/**
- * Site content. Edit this file to update your portfolio.
- * Anything marked TODO is placeholder text.
- */
+//Fill out here - Luka
+
 import type {
   ExperienceType,
   LinksType,
@@ -12,9 +10,9 @@ import type {
 import { Briefcase, FileText, Github, Home, Linkedin, Mail, User } from 'lucide-react';
 
 export const profile = {
-  name: 'Luka Aitken, EIT',
+  name: 'Luka Aitken',
   role: 'Senior Systems Analyst',
-  tagline: 'Engineer-in-Training (EIT) | Senior Systems Analyst | BEng Software Engineering Graduate',
+  tagline: 'Engineer-in-Training (EIT) | B.Eng. Software Engineering Graduate',
   avatar: '/Luka_Profile.jpg',
   email: 'lukaaitken21@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf

@@ -11,6 +11,7 @@ import { Projects } from '@/components/Projects';
 import { Resume } from '@/components/Resume';
 import { Contact } from '@/components/Contact';
 import { profile } from '@/constants';
+//import logo from '@/assets/logo.svg';
 
 export const App = () => (
   <div className='min-h-screen'>
@@ -22,8 +23,12 @@ export const App = () => (
       <Projects />
       <Resume />
       <Contact />
-      <footer className='border-t border-border py-8 text-center text-sm text-muted-foreground'>
-        © {new Date().getFullYear()} {profile.name}
+      <footer className='flex flex-col items-center gap-2 border-t border-border py-8 text-center text-sm text-muted-foreground'>
+      <img src='\itkenator_corp_transparent_original1.png' alt={`${profile.name} logo`} className='-mb-5 h-18 w-auto' />
+        
+        <span>
+          © {new Date().getFullYear()} {profile.name}
+        </span>
       </footer>
     </main>
   </div>
