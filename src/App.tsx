@@ -24,8 +24,7 @@ export const App = () => (
       <Resume />
       <Contact />
       <footer className='flex flex-col items-center gap-2 border-t border-border py-8 text-center text-sm text-muted-foreground'>
-      <img src='\itkenator_corp_transparent_original1.png' alt={`${profile.name} logo`} className='-mb-5 h-18 w-auto' />
-        
+      <img src='\images\logos\logo-final.svg' alt={`${profile.name} logo`} className='-mb-2 h-14 w-auto' />  
         <span>
           © {new Date().getFullYear()} {profile.name}
         </span>
