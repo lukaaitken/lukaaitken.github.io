@@ -17,8 +17,10 @@ export const profile = {
   email: 'lukaaitken21@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf
   bio: [
-    "Software Engineering graduate (B.Eng.), Engineer-in-Training (E.I.T.) and Senior Systems Analyst at Northern Health",
-    'Outside of coding I like to keep learning, tinker with side projects, and share what I build.', 
+    "I'm a Software Engineering graduate from Thompson Rivers University and an Engineer-in-Training (EIT) with Engineers and Geoscientists BC.",
+    "I currently work as a Senior Systems Analyst at Northern Health, where I support enterprise reporting, data integration, and business intelligence initiatives.",
+    "My work involves developing SQL queries, maintaining data marts, supporting ETL processes, and building reporting solutions that help turn complex data into meaningful information.",
+    "Outside of work, I enjoy developing personal projects, exploring new technologies, and continuing to expand my technical skills.", 
   ],
 };
 
@@ -44,14 +46,38 @@ const projectsData: ProjectType[] = [
 ]; 
 
 const education: ExperienceType[] = [
-  { year: 'SEPT 2020 – JUNE 2025', title: 'Bachelor of Engineering in Software Engineering', institute: 'Thompson Rivers University', desc: '{TO DO}' },
-    { year: 'SEPT 2015 – JUNE 2020', title: 'High School Diploma', institute: 'Duchess Park Secondary School', desc: '{TO DO}' },
+  {
+    year: 'SEPT 2020 – JUNE 2025',
+    title: 'Bachelor of Engineering in Software Engineering',
+    institute: 'Thompson Rivers University',
+    desc: 'Completed a five-year engineering program focused on software development, programming, database systems, computer networks, software design, and engineering principles. Developed practical experience through individual and team-based projects, including full-stack application development, software design, and technical problem-solving.',
+  },
+
+  { 
+    year: 'SEPT 2015 – JUNE 2020', 
+    title: 'High School Diploma', 
+    institute: 'Duchess Park Secondary School', 
+    desc: '{TO DO}' },
 ];
 
 const experience: ExperienceType[] = [
-  { year: 'JAN 2026 – Present', title: 'Senior Systems Analyst', institute: 'Northern Health', desc: "Develop and maintain SQL data marts, complex queries, and ETL processes supporting Northern Health's enterprise reporting environment. Contribute to the CeDaR platform, integrating patient and client records across clinical systems using FHIR standards. Build enterprise reports, dashboards, and scorecards using Tableau and SSRS to support data-driven decision-making across Northern Health." },
-  { year: 'SEPT 2024 – JUNE 2025', title: 'Application Technical Analyst - Casual', institute: 'Northern Health', desc: "Working as a casual during my last year of school"},
-  { year: 'AUG 2023 – AUG 2024', title: 'Application Technical Analyst - Co-op', institute: 'Northern Health', desc: ""},
+  { 
+    year: 'JAN 2026 – Present', 
+    title: 'Senior Systems Analyst', 
+    institute: 'Northern Health', 
+    desc: "Develop and maintain SQL data marts, complex queries, and ETL processes supporting Northern Health's enterprise reporting environment. Contribute to the CeDaR platform, integrating patient and client records across clinical systems using FHIR standards. Build enterprise reports, dashboards, and scorecards using Tableau and SSRS to support data-driven decision-making across Northern Health." },
+  
+  { 
+    year: 'SEPT 2024 – JUNE 2025', 
+    title: 'Application Technical Analyst - Casual', 
+    institute: 'Northern Health', 
+    desc: "Provided application support and assisted with technical initiatives within Northern Health's Clinical Application Services team while completing my final year of Software Engineering studies at Thompson Rivers University. Supported application-related workflows, documentation, and Microsoft 365 solutions. Continued contributing to team initiatives following the completion of my co-op placement."},
+  
+  { 
+    year: 'AUG 2023 – AUG 2024', 
+    title: 'Application Technical Analyst - Co-op', 
+    institute: 'Northern Health', 
+    desc: "Completed two co-op placements with Northern Health's Corporate Application Services team, contributing to application support and internal technology initiatives. Helped improve GoHealth BC workflows by migrating nursing deployment information and documentation from OneNote to SharePoint. Developed Microsoft Forms and Power Automate workflows to streamline information collection, improve communication, and automate deployment notifications. Created documentation and user guides to help staff navigate internal systems and technology."},
 ];
 
 const tools: ToolsType[] = [
