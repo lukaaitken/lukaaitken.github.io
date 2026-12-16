@@ -14,7 +14,7 @@ export const profile = {
   role: 'Senior Systems Analyst',
   tagline: 'Engineer-in-Training (EIT) | B.Eng. Software Engineering Graduate',
   avatar: '/Luka_Profile.jpg',
-  email: 'lukaaitken21@gmail.com',
+  email: 'aitkenatorcorp@gmail.com',
   resumeUrl: '/resume.pdf', // TODO: put your PDF in /public/resume.pdf
   bio: [
     "I'm a Software Engineering graduate from Thompson Rivers University and an Engineer-in-Training (EIT) with Engineers and Geoscientists BC.",
@@ -71,7 +71,7 @@ const experience: ExperienceType[] = [
     year: 'SEPT 2024 – JUNE 2025', 
     title: 'Application Technical Analyst - Casual', 
     institute: 'Northern Health', 
-    desc: "Provided application support and assisted with technical initiatives within Northern Health's Clinical Application Services team while completing my final year of Software Engineering studies at Thompson Rivers University. Supported application-related workflows, documentation, and Microsoft 365 solutions. Continued contributing to team initiatives following the completion of my co-op placement."},
+    desc: "Provided application support and assisted with technical initiatives within Northern Health's Corporate Application Services team while completing my final year of Software Engineering studies at Thompson Rivers University. Supported application-related workflows, documentation, and Microsoft 365 solutions. Continued contributing to team initiatives following the completion of my co-op placement."},
   
   { 
     year: 'AUG 2023 – AUG 2024', 
